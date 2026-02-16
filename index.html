@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KPI Тижневий План Відділу Продажів</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400&display=swap');
+
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
+      color: #e0e0e0;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      background: #121212;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+      border: 2px solid #ff5a00;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff5a00, #c76e00, #ffaa00);
+      padding: 40px 30px;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+      font-weight: 700;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.3em;
+      opacity: 0.9;
+    }
+
+    .section {
+      padding: 40px 30px;
+    }
+
+    .section h2 {
+      color: #ffaa00;
+      font-size: 2.2em;
+      margin-bottom: 25px;
+      text-align: center;
+      position: relative;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+
+    .section h2::after {
+      content: '';
+      display: block;
+      width: 120px;
+      height: 4px;
+      background: linear-gradient(90deg, #ff5a00, #c00d0d);
+      margin: 15px auto 0;
+      border-radius: 2px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0 12px;
+      margin-bottom: 40px;
+    }
+
+    th, td {
+      padding: 18px 20px;
+      text-align: left;
+      background: #1e1e2e;
+      color: #f0f0f0;
+      border: none;
+    }
+
+    th {
+      background: linear-gradient(90deg, #c76e00, #ff5a00);
+      color: #fff;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      position: relative;
+    }
+
+    th::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, rgba(255,90,0,0.2), rgba(255,170,0,0.1));
+      opacity: 0.3;
+    }
+
+    tr {
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    tr:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(255,90,0,0.3);
+    }
+
+    td:nth-child(1) {
+      font-weight: 600;
+      color: #ffaa00;
+    }
+
+    td:nth-child(2), td:nth-child(3) {
+      color: #ffd700;
+    }
+
+    td:nth-child(4) {
+      color: #e0e0e0;
+    }
+
+    .footer {
+      background: linear-gradient(90deg, #c00d0d, #ff5a00);
+      padding: 20px;
+      text-align: center;
+      font-size: 1.2em;
+      color: #fff;
+      border-top: 3px solid #ffd700;
+    }
+
+    .services {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 1.1em;
+      color: #ffaa00;
+    }
+
+    .services ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .services li {
+      background: #2a2a3a;
+      padding: 10px 20px;
+      border-radius: 30px;
+      border: 1px solid #ff5a00;
+      color: #ffd700;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      th {
+        display: none;
+      }
+      tr {
+        margin-bottom: 20px;
+        border: 2px solid #ff5a00;
+        border-radius: 10px;
+      }
+      td {
+        border: none;
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+      }
+      td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        font-weight: bold;
+        text-align: left;
+        color: #ffaa00;
+      }
+      .section {
+        padding: 30px 15px;
+      }
+      header h1 {
+        font-size: 2.2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>Тижневий KPI Відділу Продажів</h1>
+    <pПослуги: Бізнес-плани, Дослідження ринків, Аналітика, IT-розробка, Маркетинг</p>
+  </header>
+
+  <div class="section">
+    <h2>Керівник</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>KPI</th>
+          <th>Ціль</th>
+          <th>Мінімум</th>
+          <th>Як досягати / Коментар</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="KPI">Власні booked meetings</td>
+          <td data-label="Ціль">6–10</td>
+          <td data-label="Мінімум">5</td>
+          <td data-label="Коментар">Discovery / sales calls</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Cold calls (власні)</td>
+          <td data-label="Ціль">80–140</td>
+          <td data-label="Мінімум">70</td>
+          <td data-label="Коментар">40–70 Україна + 40–70 ЄС/США (по часу)</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">LinkedIn outreach (персоналізовані + connection req + follow-up)</td>
+          <td data-label="Ціль">100–160</td>
+          <td data-label="Мінімум">80</td>
+          <td data-label="Коментар">20–30/день, 50% з research</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Upwork/Toptal/Fiverr proposals/messages</td>
+          <td data-label="Ціль">30–60</td>
+          <td data-label="Мінімум">25</td>
+          <td data-label="Коментар">Тільки high-value проекти (USA/EU, market research/business plans/analytics)</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Proposals sent (власні)</td>
+          <td data-label="Ціль">10–15</td>
+          <td data-label="Мінімум">8</td>
+          <td data-label="Коментар">Після дзвінків/LinkedIn</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Mini-research / value hooks sent</td>
+          <td data-label="Ціль">5–10</td>
+          <td data-label="Мінімум">4</td>
+          <td data-label="Коментар">Безкоштовний аналіз як lead magnet</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Коучинг команди + review KPI</td>
+          <td data-label="Ціль">4 сесії</td>
+          <td data-label="Мінімум">3</td>
+          <td data-label="Коментар">1:1 + щотижневий stand-up</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Помічник по Україні</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>KPI</th>
+          <th>Ціль</th>
+          <th>Мінімум</th>
+          <th>Пояснення / Тактика</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="KPI">Cold calls</td>
+          <td data-label="Ціль">150–220</td>
+          <td data-label="Мінімум">120</td>
+          <td data-label="Тактика">30–45/день, фокус на прямих дзвінках CEO/CMO</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">LinkedIn outreach (DM + connection + follow-up)</td>
+          <td data-label="Ціль">400–600</td>
+          <td data-label="Мінімум">300</td>
+          <td data-label="Тактика">80–120/день (масовий + 40% персоналізований)</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Cold emails (якщо є база)</td>
+          <td data-label="Ціль">200–350</td>
+          <td data-label="Мінімум">150</td>
+          <td data-label="Тактика">Інструменти типу Instantly/Lemlist</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Booked meetings</td>
+          <td data-label="Ціль">12–20</td>
+          <td data-label="Мінімум">10</td>
+          <td data-label="Тактика">Головний результат</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Qualified leads (SQL)</td>
+          <td data-label="Ціль">7–12</td>
+          <td data-label="Мінімум">6</td>
+          <td data-label="Тактика">Готові до пропозиції</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Помічник по ЄС/США</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>KPI</th>
+          <th>Ціль</th>
+          <th>Мінімум</th>
+          <th>Пояснення / Тактика</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="KPI">Personalized LinkedIn outreach</td>
+          <td data-label="Ціль">250–400</td>
+          <td data-label="Мінімум">200</td>
+          <td data-label="Тактика">50–80/день, обов'язково research (пости/компанія/біль)</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Cold calls / scheduled Zooms</td>
+          <td data-label="Ціль">60–100</td>
+          <td data-label="Мінімум">50</td>
+          <td data-label="Тактика">Заплановані дзвінки > random (враховувати пояси)</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Upwork / Toptal / Fiverr proposals + messages</td>
+          <td data-label="Ціль">50–90</td>
+          <td data-label="Мінімум">40</td>
+          <td data-label="Тактика">Фільтр: проекти $3k+, ключові слова market research / business plan / analytics / competitive analysis</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Booked meetings</td>
+          <td data-label="Ціль">8–14</td>
+          <td data-label="Мінімум">7</td>
+          <td data-label="Тактика">Якість > кількість</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Mini-research sent as hook</td>
+          <td data-label="Ціль">6–12</td>
+          <td data-label="Мінімум">5</td>
+          <td data-label="Тактика">20–40-хвилинний інсайт безкоштовно</td>
+        </tr>
+        <tr>
+          <td data-label="KPI">Qualified leads (SQL)</td>
+          <td data-label="Ціль">5–10</td>
+          <td data-label="Мінімум">4</td>
+          <td data-label="Тактика"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="services">
+    <h2>Послуги, які продаємо</h2>
+    <ul>
+      <li>Бізнес-плани</li>
+      <li>Дослідження ринків</li>
+      <li>Аналіз ринків</li>
+      <li>Аналіз конкурентів</li>
+      <li>Розробка сайтів</li>
+      <li>Розробка додатків</li>
+      <li>Розробка ботів</li>
+      <li>Маркетинг: SMM</li>
+      <li>SEO</li>
+      <li>Реклама Google/Facebook</li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    Загальний pipeline команди: 150 000 – 300 000 грн<br>
+    Звіт: 23.02.2026 • 
+  </div>
+</div>
+
+</body>
+</html>
